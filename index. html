@@ -1,0 +1,47 @@
+<<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Meu Blog de umbanda </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#">Substituir essa parte por uma frase chamativa, envolvendo o tema</a>
+        
+    </nav>
+    <header>
+        <h1>Nessa parte apresentar o tema</h1>
+        <p>Nessa parte descrever sobre o tema</p>
+    </header>
+    <div class="row">
+    <aside>
+        <h3>Sobre Mim</h3>
+        <p class="autor">Nessa parte escrever o nome completo</p>
+        <img src="https://i.pinimg.com/736x/db/84/ff/db84ff96eb63458c98ca1a8c4d544ffb.jpg" alt="">
+        <p>Nessa parte falar mais sobre o tema</p>
+        <h3>Minha Galeria</h3>
+        <p>Nessa parte falar um pouco sobre o que as imagens representam</p>
+        </div>
+
+        
+<div class="img-fake">
+
+
+
+
+
+</aside>
+
+</div>
+
+    <footer>
+        
+       Aqui colocar o nome completo - Todos os Direitos Reservados | 2026
+
+    </footer>
+
+
+</body>
+</html>
